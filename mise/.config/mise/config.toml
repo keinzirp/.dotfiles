@@ -156,6 +156,10 @@ entries."~/.pi/agent/skills/grill-me" = { mode = "symlink" }
 root = "sol"
 mode = "copy"
 
+[dotfile_groups.raycast]
+root = "raycast"
+entries."~/.config/raycast" = { mode = "symlink" }
+
 [dotfile_groups.ssh]
 root = "ssh"
 entries."~/.ssh/config" = { mode = "copy", permissions = "0600" }
@@ -194,6 +198,7 @@ post-tools = 'mise exec -- ktsctl sync bash c cpp css html javascript json jsonc
 "brew:imagemagick-full" = "latest"
 "brew:mdcat" = "latest"
 "brew:newsboat" = "latest"
+"brew:nextdns" = "latest"
 "brew:nushell" = "latest"
 "brew:overmind" = "latest"
 "brew:pgcli" = "latest"
@@ -210,6 +215,7 @@ post-tools = 'mise exec -- ktsctl sync bash c cpp css html javascript json jsonc
 "brew-cask:nikitabobko/tap/aerospace" = { version = "latest", adopt = true }
 "brew-cask:activitywatch" = { version = "latest", adopt = true }
 "brew-cask:pearcleaner" = { version = "latest", adopt = true }
+"brew-cask:raycast" = { version = "latest", adopt = true }
 "brew-cask:tableplus" = { version = "latest", adopt = true }
 "brew-cask:bettercmdtab" = "latest"
 "brew-cask:colemak-dh" = "latest"
@@ -217,6 +223,7 @@ post-tools = 'mise exec -- ktsctl sync bash c cpp css html javascript json jsonc
 "brew-cask:hiddenbar" = "latest"
 "brew-cask:kdenlive" = "latest"
 "brew-cask:meld" = "latest"
+"brew-cask:marvin" = { version = "latest", adopt = true }
 "brew-cask:music-decoy" = "latest"
 "brew-cask:openlogi" = "latest"
 "brew-cask:orbstack" = "latest"
