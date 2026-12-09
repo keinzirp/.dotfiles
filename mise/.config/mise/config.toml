@@ -213,7 +213,6 @@ post-tools = 'mise exec -- ktsctl sync bash c cpp css html javascript json jsonc
 "brew-cask:hiddenbar" = "latest"
 "brew-cask:kdenlive" = "latest"
 "brew-cask:meld" = "latest"
-"brew-cask:marvin" = { version = "latest", adopt = true }
 "brew-cask:music-decoy" = "latest"
 "brew-cask:openlogi" = "latest"
 "brew-cask:orbstack" = "latest"

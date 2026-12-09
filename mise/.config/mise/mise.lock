@@ -43,35 +43,37 @@ url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.2/lua
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/635852571"
 
 [[tools."aqua:ajeetdsouza/zoxide"]]
-version = "0.10.0"
+version = "0.11.0"
 backend = "aqua:ajeetdsouza/zoxide"
 specifiers = ["latest"]
 
 [tools."aqua:ajeetdsouza/zoxide"."platforms.macos-arm64"]
-checksum = "sha256:b55ae6f2f5f23d0a6ccb3bd4eeb2af9c7e0a6556e5255c82100e40305129bbb0"
-url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/466316174"
+checksum = "sha256:9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8"
+checksum_source = "mise-versions"
+url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826643712"
 
 [[tools."aqua:atuinsh/atuin"]]
-version = "18.25.1"
+version = "18.26.0"
 backend = "aqua:atuinsh/atuin"
 specifiers = ["latest"]
 
 [tools."aqua:atuinsh/atuin"."platforms.macos-arm64"]
-checksum = "sha256:c2d94ae74da55c644de08ce3eedb0abd5f4a32340f3e9b8e2dade29764ac524c"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.25.1/atuin-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/773455322"
+checksum = "sha256:d339516ed61ea550b0bfd3c5376f54d1b33a76aadaa3afb8485720b9abdd1c97"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/825289722"
 provenance = "github-attestations"
 
 [[tools."aqua:carapace-sh/carapace-bin"]]
-version = "1.8.5"
+version = "1.8.6"
 backend = "aqua:carapace-sh/carapace-bin"
 specifiers = ["latest"]
 
 [tools."aqua:carapace-sh/carapace-bin"."platforms.macos-arm64"]
-checksum = "sha256:570917704105be2a2bb0f3d436bf13f772a151ddeb6d644767caba932598a28f"
-url = "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/carapace-sh/carapace-bin/releases/assets/782913396"
+checksum = "sha256:25e1cb99e6e7474afa768969a4185f2cc16e5a44f8823d7e9ac0559a2fa0d380"
+checksum_source = "mise-versions"
+url = "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/carapace-sh/carapace-bin/releases/assets/841885155"
 
 [[tools."aqua:casey/just"]]
 version = "1.59.0"
@@ -94,14 +96,14 @@ url = "https://github.com/chmln/sd/releases/download/v1.1.0/sd-v1.1.0-aarch64-ap
 url_api = "https://api.github.com/repos/chmln/sd/releases/assets/362325451"
 
 [[tools."aqua:cli/cli"]]
-version = "2.106.0"
+version = "2.106.1"
 backend = "aqua:cli/cli"
 specifiers = ["latest"]
 
 [tools."aqua:cli/cli"."platforms.macos-arm64"]
-checksum = "sha256:22b2b723dfbc69b6022b1b08604ff51c0db5aa8b6774b4ced1a47b8413a995d6"
-url = "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_macOS_arm64.zip"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/793444946"
+checksum = "sha256:629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1"
+url = "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/829690947"
 provenance = "github-attestations"
 
 [[tools."aqua:dandavison/delta"]]
@@ -114,17 +116,6 @@ checksum = "sha256:59d7c09bf77d0e7c16de6a763401192a0fb21d72f76d037caa75493fbbfa7
 url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/805655133"
 
-[[tools."aqua:getzola/zola"]]
-version = "0.23.6"
-backend = "aqua:getzola/zola"
-specifiers = ["latest"]
-
-[tools."aqua:getzola/zola"."platforms.macos-arm64"]
-checksum = "sha256:cbffbd29b3f59c3f52633507c8cb945a7a02d8b1399b43b235f5932912297aa3"
-url = "https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/getzola/zola/releases/assets/560029425"
-provenance = "github-attestations"
-
 [[tools."aqua:idursun/jjui"]]
 version = "0.10.14"
 backend = "aqua:idursun/jjui"
@@ -136,14 +127,15 @@ url = "https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-d
 url_api = "https://api.github.com/repos/idursun/jjui/releases/assets/797791380"
 
 [[tools."aqua:jj-vcs/jj"]]
-version = "0.47.1"
+version = "0.48.0"
 backend = "aqua:jj-vcs/jj"
 specifiers = ["latest"]
 
 [tools."aqua:jj-vcs/jj"."platforms.macos-arm64"]
-checksum = "sha256:50129b527f7cd6aef82aebd4bb2b670bb56766adc509ef3279c4327aa3592255"
-url = "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jj-vcs/jj/releases/assets/711488052"
+checksum = "sha256:b07c08bb399066b4997322f368a2b55c0cac904e20027a2cd8ba0dbbcca65ede"
+checksum_source = "mise-versions"
+url = "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jj-vcs/jj/releases/assets/828664111"
 
 [[tools."aqua:jqlang/jq"]]
 version = "1.8.2"
@@ -167,14 +159,15 @@ url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darw
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590797"
 
 [[tools."aqua:koalaman/shellcheck"]]
-version = "0.11.0"
+version = "0.12.0"
 backend = "aqua:koalaman/shellcheck"
 specifiers = ["latest"]
 
 [tools."aqua:koalaman/shellcheck"."platforms.macos-arm64"]
-checksum = "sha256:56affdd8de5527894dca6dc3d7e0a99a873b0f004d7aabc30ae407d3f48b0a79"
-url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz"
-url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056932"
+checksum = "sha256:4ea9ce683eb2a3350fb87940161b0c2c15e5d98dff3f410860401c9c9664c11a"
+checksum_source = "mise-versions"
+url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz"
+url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569010"
 
 [[tools."aqua:kubernetes/kubernetes/kubectl"]]
 version = "1.37.3"
@@ -186,14 +179,14 @@ checksum = "sha256:7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8
 url = "https://dl.k8s.io/v1.37.3/bin/darwin/arm64/kubectl"
 
 [[tools."aqua:linebender/resvg"]]
-version = "0.50.0"
+version = "0.51.0"
 backend = "aqua:linebender/resvg"
 specifiers = ["latest"]
 
 [tools."aqua:linebender/resvg"."platforms.macos-arm64"]
-checksum = "sha256:8155b569f2b93723ba3645b53536eead3b591c8faf62bdaafd3033ba37838837"
-url = "https://github.com/linebender/resvg/releases/download/v0.50.0/resvg-macos-aarch64.zip"
-url_api = "https://api.github.com/repos/linebender/resvg/releases/assets/736385482"
+checksum = "sha256:6720c6c1cea5ea65297571a49f765183c3074977a9e84554cdc036296c5c7b57"
+url = "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-macos-aarch64.zip"
+url_api = "https://api.github.com/repos/linebender/resvg/releases/assets/846874036"
 
 [[tools."aqua:rclone/rclone"]]
 version = "1.76.0"
@@ -206,14 +199,15 @@ url = "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0
 url_api = "https://api.github.com/repos/rclone/rclone/releases/assets/717771561"
 
 [[tools."aqua:rust-lang/rust-analyzer"]]
-version = "2026-11-23"
+version = "2026-12-07"
 backend = "aqua:rust-lang/rust-analyzer"
 specifiers = ["latest"]
 
 [tools."aqua:rust-lang/rust-analyzer"."platforms.macos-arm64"]
-checksum = "sha256:9d996784c9bc811642edd9d993c8c85e12c7111463a8e426d5e74c27da1bc0a5"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-aarch64-apple-darwin.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/782279313"
+checksum = "sha256:47d30cff7d3437433e55f182fa60f44a5a71ae7133c177617140a59202adf2ae"
+checksum_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-07/rust-analyzer-aarch64-apple-darwin.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/844505641"
 
 [[tools."aqua:sharkdp/bat"]]
 version = "0.27.0"
@@ -305,19 +299,14 @@ specifiers = ["latest"]
 [tools."cargo:taplo-cli".options]
 features = "lsp"
 
-[[tools."cargo:ttyper"]]
-version = "1.6.0"
-backend = "cargo:ttyper"
-specifiers = ["1.6.0"]
-
 [[tools.flutter]]
-version = "3.50.1"
+version = "3.50.2"
 backend = "http:flutter"
 specifiers = ["latest"]
 
 [tools.flutter."platforms.macos-arm64"]
-checksum = "sha256:872883d49965e0cc1d8e477d2d87f2f45930d13f94b34889e53783586f04c715"
-url = "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_arm64_3.50.1-stable.zip"
+checksum = "sha256:b68ccf5b6632f71ab0c8c7071e9e5017880933a311c164a51c7d03719f7d9578"
+url = "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_arm64_3.50.2-stable.zip"
 
 [[tools."github:2e3s/aw-watcher-media-player"]]
 version = "1.1.4"
@@ -343,14 +332,15 @@ url = "https://github.com/Yukaii/gitlinker.cr/releases/download/nightly/gitlinke
 url_api = "https://api.github.com/repos/Yukaii/gitlinker.cr/releases/assets/298807307"
 
 [[tools."github:carapace-sh/carapace-bridge"]]
-version = "1.8.1"
+version = "1.8.2"
 backend = "github:carapace-sh/carapace-bridge"
 specifiers = ["latest"]
 
 [tools."github:carapace-sh/carapace-bridge"."platforms.macos-arm64"]
-checksum = "sha256:890b4a53be17abacf606ed14b62e8d257e5f94e69385c5ff92ec2960b13156ed"
-url = "https://github.com/carapace-sh/carapace-bridge/releases/download/v1.8.1/carapace-bridge_1.8.1_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/carapace-sh/carapace-bridge/releases/assets/714532668"
+checksum = "sha256:d469df823d5938c98c28fbb0cf947f2a0b67d8edec2fab59a38a12929c59a8c2"
+checksum_source = "mise-versions"
+url = "https://github.com/carapace-sh/carapace-bridge/releases/download/v1.8.2/carapace-bridge_1.8.2_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/carapace-sh/carapace-bridge/releases/assets/822462508"
 
 [[tools."github:kakoune-lsp/kakoune-lsp"]]
 version = "22.0.0"
@@ -406,17 +396,17 @@ checksum = "sha256:bd5ff11de5e247372e8b27df700938bd02fe8fe81e24cd297e1daeb027d31
 url = "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_aarch64_mac_hotspot_27.0.1.1_4.tar.gz"
 
 [[tools.node]]
-version = "26.13.1"
+version = "26.14.0"
 backend = "core:node"
 specifiers = ["26"]
 
 [tools.node."platforms.macos-arm64"]
-checksum = "sha256:aec2514ea1ceb2ba52455e9ec65986f6749a06dd759e5db2a72e6889668c9735"
-url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz"
+checksum = "sha256:1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe"
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz"
 
 [[tools."npm:@earendil-works/pi-coding-agent"]]
-version = "1.7.0"
-aube = { path = "locks/npm-earendil-works-pi-coding-agent/1.7.0", digest = "sha256:cf594769d8399b02be7c4a4a191a3026ef44b763a42b664db277b59f81fd9067" }
+version = "1.8.0"
+aube = { path = "locks/npm-earendil-works-pi-coding-agent/1.8.0", digest = "sha256:1c142010c8275b1b442b7cb6d00bfea21d996988eeead95c2c91f850eb97248c" }
 backend = "npm:@earendil-works/pi-coding-agent"
 specifiers = ["latest"]
 
@@ -436,8 +426,8 @@ specifiers = ["latest"]
 allow_low_downloads = "true"
 
 [[tools."npm:svelte-language-server"]]
-version = "0.18.6"
-aube = { path = "locks/npm-svelte-language-server/0.18.6~61cf7073", digest = "sha256:fffb1a525db466cf384c24b456c8e46afc2ffa7c527f595778f2ae0ed14ee9ad" }
+version = "0.18.8"
+aube = { path = "locks/npm-svelte-language-server/0.18.8~61cf7073", digest = "sha256:a736d536f58eaedb701b394cc9c319bc6703916f60bb0698ce10236152e9679d" }
 backend = "npm:svelte-language-server"
 specifiers = ["latest"]
 
@@ -486,14 +476,14 @@ specifiers = ["latest"]
 uv = { path = "locks/pipx-python-lsp-server/1.15.0", digest = "sha256:55f6979b6855deffeb0a35fc01add7173a436577445deff4f1034966e393d9fb" }
 
 [[tools.pnpm]]
-version = "12.25.0"
+version = "12.28.0"
 backend = "aqua:pnpm/pnpm"
 specifiers = ["12"]
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:694294b5cbf0b8132bfb006c95a47631f217eb407c90c9a7ec07212086eb8123"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.25.0/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/809627067"
+checksum = "sha256:225ea13d30ad851f9a73ef71afb5b99e23516d6ec53ba53f1766d370ef0f3e1c"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341901"
 provenance = "github-attestations"
 
 [[tools.python]]
@@ -532,12 +522,12 @@ specifiers = ["latest"]
 crate = "skyspell_kak"
 
 [[tools.uv]]
-version = "0.13.10"
+version = "0.13.13"
 backend = "aqua:astral-sh/uv"
 specifiers = ["latest"]
 
 [tools.uv."platforms.macos-arm64"]
-checksum = "sha256:e419bf07533bdbf48795fc793601c834dd79db57a8c49ce8e25cfe3a8639958d"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/788884643"
+checksum = "sha256:9e859ab62a9ad9a37ad8f33bb6982fd1529f1d6cd166355b77eb30fec703a5e5"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832743768"
 provenance = "github-attestations"

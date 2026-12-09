@@ -77,9 +77,6 @@ apps = [
 [bootstrap.macos.defaults."bobko.aerospace"]
 displayStyle = "monospacedText"
 
-[bootstrap.macos.defaults."com.dwarvesv.minimalbar"]
-isShowPreferences = false
-
 [bootstrap.macos.defaults."digital.twisted.noTunes"]
 hideIcon = true
 
