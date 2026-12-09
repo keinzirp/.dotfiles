@@ -240,7 +240,7 @@ evaluate-commands %{
             args = ["--stdio"]
             settings_section = "_"
             [typescript-language-server.settings._]
-            tsserver.fallbackPath = "$(mise where npm:typescript@6 2>/dev/null || mise where npm:typescript)/node_modules/typescript/lib/tsserver.js"
+            tsserver.fallbackPath = "$(mise where npm:typescript@6)/node_modules/typescript/lib/tsserver.js"
 
             [eslint-language-server]
             command = "vscode-eslint-language-server"

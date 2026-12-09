@@ -52,16 +52,6 @@ checksum = "sha256:b55ae6f2f5f23d0a6ccb3bd4eeb2af9c7e0a6556e5255c82100e40305129b
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/466316174"
 
-[[tools."aqua:anthropics/claude-code"]]
-version = "2.1.332"
-backend = "aqua:anthropics/claude-code"
-specifiers = ["latest"]
-
-[tools."aqua:anthropics/claude-code"."platforms.macos-arm64"]
-checksum = "sha256:96d9c674ec1da19b96d1f143129f1a032f65b5991421aeac8d2f1bd4c3881c69"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/789036291"
-
 [[tools."aqua:atuinsh/atuin"]]
 version = "18.25.1"
 backend = "aqua:atuinsh/atuin"
@@ -436,6 +426,15 @@ aube = { path = "locks/npm-bash-language-server/5.8.1", digest = "sha256:8884e71
 backend = "npm:bash-language-server"
 specifiers = ["latest"]
 
+[[tools."npm:keyoxide"]]
+version = "0.4.4"
+aube = { path = "locks/npm-keyoxide/0.4.4~498ae854", digest = "sha256:583abf1392ffdd4e245c2e6a4772caf54ec07c18c17b289d38df5e56b251c491" }
+backend = "npm:keyoxide"
+specifiers = ["latest"]
+
+[tools."npm:keyoxide".options]
+allow_low_downloads = "true"
+
 [[tools."npm:svelte-language-server"]]
 version = "0.18.6"
 aube = { path = "locks/npm-svelte-language-server/0.18.6~61cf7073", digest = "sha256:fffb1a525db466cf384c24b456c8e46afc2ffa7c527f595778f2ae0ed14ee9ad" }
@@ -450,6 +449,12 @@ version = "7.0.2"
 aube = { path = "locks/npm-typescript/7.0.2", digest = "sha256:3d06b3b23564c68cdad7815c356edb1506fab1c42bfb8c54234134fd9650ec17" }
 backend = "npm:typescript"
 specifiers = ["7"]
+
+[[tools."npm:typescript"]]
+version = "6.0.3"
+aube = { path = "locks/npm-typescript/6.0.3", digest = "sha256:bfd4f60761264c1fe455bfca4cc3841cabe82be4d3aa7c85d578f29f6a674804" }
+backend = "npm:typescript"
+specifiers = ["6"]
 
 [[tools."npm:typescript-language-server"]]
 version = "6.1.0"

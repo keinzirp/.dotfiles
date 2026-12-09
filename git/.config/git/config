@@ -20,8 +20,6 @@
   conflictStyle = zdiff3
 [include]
 	path = ~/.config/git/.gitconfig.personal
-[includeIf "gitdir:~/Development/Work/"]
-	path = ~/.config/git/.gitconfig.work
 
 [alias]
 	s = status

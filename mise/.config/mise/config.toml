@@ -47,7 +47,6 @@ rust = { version = "latest", components = ["rust-src"], targets = ["wasm32-wasip
 "aqua:tree-sitter/tree-sitter" = "latest"
 "aqua:LuaLS/lua-language-server" = "latest"
 "aqua:atuinsh/atuin" = "latest"
-"aqua:anthropics/claude-code" = "latest"
 "aqua:rust-lang/rust-analyzer" = "latest"
 "aqua:tealdeer-rs/tealdeer" = "latest"
 "aqua:sharkdp/bat" = "latest"
@@ -57,7 +56,6 @@ rust = { version = "latest", components = ["rust-src"], targets = ["wasm32-wasip
 "aqua:junegunn/fzf" = "latest"
 "aqua:cli/cli" = "latest"
 "aqua:dandavison/delta" = "latest"
-"aqua:getzola/zola" = "latest"
 "aqua:jj-vcs/jj" = "latest"
 "aqua:idursun/jjui" = "latest"
 "aqua:jqlang/jq" = "latest"
@@ -70,15 +68,15 @@ rust = { version = "latest", components = ["rust-src"], targets = ["wasm32-wasip
 "aqua:sxyazi/yazi" = "latest"
 "aqua:ajeetdsouza/zoxide" = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
-"npm:typescript" = "7"
+"npm:typescript" = ["7", "6"]
 "npm:typescript-language-server" = "latest"
 "npm:vscode-langservers-extracted" = "latest"
 "npm:yaml-language-server" = "latest"
 "npm:svelte-language-server" = { version = "latest", trust_policy_excludes = ["svelte@4.2.20"] }
 "npm:bash-language-server" = "latest"
+"npm:keyoxide" = { version = "latest", allow_low_downloads = true }
 "pipx:python-lsp-server" = "latest"
 "pipx:psbs" = "latest"
-"cargo:ttyper" = "1.6.0"
 
 [tools."http:kakoune"]
 version = "2026.05.21"
@@ -130,6 +128,7 @@ entries."~/.config/kak" = { mode = "symlink" }
 
 [dotfile_groups.mise]
 root = "mise"
+entries."~/.config/mise/locks" = { mode = "symlink" }
 
 [dotfile_groups.newsboat]
 root = "newsboat"
@@ -156,17 +155,9 @@ entries."~/.pi/agent/skills/grill-me" = { mode = "symlink" }
 root = "sol"
 mode = "copy"
 
-[dotfile_groups.raycast]
-root = "raycast"
-entries."~/.config/raycast" = { mode = "symlink" }
-
 [dotfile_groups.ssh]
 root = "ssh"
 entries."~/.ssh/config" = { mode = "copy", permissions = "0600" }
-
-[dotfile_groups.timewarrior]
-root = "timewarrior"
-entries."~/.config/timewarrior" = { mode = "symlink" }
 
 [dotfile_groups.yazi]
 root = "yazi"
@@ -215,7 +206,6 @@ post-tools = 'mise exec -- ktsctl sync bash c cpp css html javascript json jsonc
 "brew-cask:nikitabobko/tap/aerospace" = { version = "latest", adopt = true }
 "brew-cask:activitywatch" = { version = "latest", adopt = true }
 "brew-cask:pearcleaner" = { version = "latest", adopt = true }
-"brew-cask:raycast" = { version = "latest", adopt = true }
 "brew-cask:tableplus" = { version = "latest", adopt = true }
 "brew-cask:bettercmdtab" = "latest"
 "brew-cask:colemak-dh" = "latest"

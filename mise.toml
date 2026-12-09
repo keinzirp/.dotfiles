@@ -1,2 +1,3 @@
 [dotfile_groups.mise]
 root = "mise"
+entries."~/.config/mise/locks" = { mode = "symlink" }

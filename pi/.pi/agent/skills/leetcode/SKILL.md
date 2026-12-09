@@ -1,20 +1,14 @@
 ---
 name: leetcode
-description: Set up or maintain a local Python LeetCode exercise in ~/Development/Other/leetcode without solving it. Use when the user provides a LeetCode title, number, or URL, or asks to import a problem.
+description: Set up or maintain a local Python LeetCode exercise without solving it. Use when the user provides a LeetCode title, number, or URL, or asks to import a problem.
 ---
 
 # Local LeetCode
 
-Use the user's local workspace:
+Use the LeetCode workspace the user specifies. If you are not already in it and no path was given, ask where to save the exercise. Keep exercises as single Python files at the workspace root. Do not create a problem directory or a `main.py` file. For a title such as `518. Coin Change II`, create or update:
 
 ```text
-~/Development/Other/leetcode
-```
-
-This workspace keeps exercises as single Python files at its root. Do not create a problem directory or a `main.py` file. For a title such as `518. Coin Change II`, create or update:
-
-```text
-~/Development/Other/leetcode/518-coin-change-ii.py
+518-coin-change-ii.py
 ```
 
 ## Workflow
@@ -23,7 +17,7 @@ This workspace keeps exercises as single Python files at its root. Do not create
 2. Retrieve the problem description, examples, and Python function signature from the LeetCode URL or web search. If unavailable, ask the user to paste them.
 3. Create the root-level `.py` file. Comment every description line with `# `. Add only imports required by the supplied template, then add the template unchanged.
 4. Add two blank lines before an `if __name__ == "__main__":` block. Put runnable example calls there, print actual and expected values, and assert direct comparable outputs. For outputs with multiple valid forms, write a validator in the test block rather than asserting one exact result.
-5. Run `python3 ~/Development/Other/leetcode/<slug>.py` and show the result.
+5. Run `python3 <slug>.py` from the workspace root and show the result.
 
 ## Learning policy
 
